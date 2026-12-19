@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Churn Data Drift Report</title>
+<style>
+body { font-family: Arial; margin: 40px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+th { background: #eeeeee; }
+</style>
+</head>
+<body>
+<h1>Churn Data Drift Report</h1>
+<p>Reference dataset: churn_v1.csv (1200 rows)</p>
+<p>Current dataset: churn_v2.csv (1500 rows)</p>
+<h2>Summary</h2>
+<p>Columns analyzed: 6</p>
+<p>Columns with detected drift: 0</p>
+<h2>Column comparison</h2>
+<table>
+<tr><th>Column</th><th>Reference</th><th>Current</th>
+<th>Difference</th><th>Result</th></tr>
+
+    <tr>
+      <td>tenure_months</td>
+      <td>36.18</td>
+      <td>36.38</td>
+      <td>0.56%</td>
+      <td>No significant drift</td>
+    </tr>
+    
+    <tr>
+      <td>monthly_charges</td>
+      <td>66.27</td>
+      <td>66.46</td>
+      <td>0.29%</td>
+      <td>No significant drift</td>
+    </tr>
+    
+    <tr>
+      <td>support_calls</td>
+      <td>1.41</td>
+      <td>1.47</td>
+      <td>3.62%</td>
+      <td>No significant drift</td>
+    </tr>
+    
+    <tr>
+      <td>contract</td>
+      <td>Reference distribution</td>
+      <td>Current distribution</td>
+      <td>5.20 percentage points</td>
+      <td>No significant drift</td>
+    </tr>
+    
+    <tr>
+      <td>internet_service</td>
+      <td>Reference distribution</td>
+      <td>Current distribution</td>
+      <td>2.68 percentage points</td>
+      <td>No significant drift</td>
+    </tr>
+    
+    <tr>
+      <td>churn</td>
+      <td>Reference distribution</td>
+      <td>Current distribution</td>
+      <td>1.75 percentage points</td>
+      <td>No significant drift</td>
+    </tr>
+    
+</table>
+<p>Method: Relative mean difference for numerical columns and maximum
+category proportion difference for categorical columns.</p>
+<p>Threshold: 10%. This is a custom statistical comparison,
+not an Evidently report.</p>
+</body>
+</html>
