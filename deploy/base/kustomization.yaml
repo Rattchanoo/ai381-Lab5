@@ -12,4 +12,4 @@ resources:
 images:
   - name: ghcr.io/rattchanoo/ai381-lab5
     newName: ghcr.io/rattchanoo/ai381-lab5
-    newTag: bd6d920
+    newTag: ecc5abc
