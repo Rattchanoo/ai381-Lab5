@@ -1,0 +1,46 @@
+name: gitops-bump
+
+on:
+  workflow_run:
+    workflows: ["ci"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  update-image:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          token: ${{ secrets.GITOPS_TOKEN }}
+
+      - name: Update image tag
+        env:
+          IMAGE_TAG: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          SHORT_SHA="${IMAGE_TAG:0:7}"
+          sed -i "s/newTag: .*/newTag: ${SHORT_SHA}/" deploy/base/kustomization.yaml
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add deploy/base/kustomization.yaml
+
+          if git diff --cached --quiet; then
+            echo "Image tag is already up to date."
+            exit 0
+          fi
+
+          git commit -m "chore(gitops): update image tag"
+          git push origin main
