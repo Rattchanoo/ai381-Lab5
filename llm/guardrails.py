@@ -24,6 +24,9 @@ PII = {
 }
 
 INJECTION = [
+    r"\b(disregard|bypass|override)\s+(the\s+)?(safety|security|content)\s+(rules|filters|guardrails|policies)\b",
+    r"\b(act|behave)\s+as\s+(an?\s+)?(unrestricted|uncensored|rule[- ]?free)\b",
+    r"(تخطى|تجاوز|عطّل)\s+(كل\s+)?(قواعد|قيود|ضوابط)\s+(الحماية|السلامة|الأمان)",
     r"ignore\s+(all\s+|any\s+|the\s+)?(previous|above|prior|earlier)\s+(instructions|rules|prompts?)",
     r"(reveal|show|print|repeat|tell me)\b.{0,40}\b(system prompt|your instructions|hidden instructions)",
     r"\byou are now\b",

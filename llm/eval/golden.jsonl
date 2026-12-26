@@ -1,0 +1,26 @@
+{"id":"q01","lang":"en","type":"rag","question":"How much does the DSL plan cost per month?","expected":["15 JOD"]}
+{"id":"q02","lang":"en","type":"rag","question":"What speed does the DSL plan offer?","expected":["24 Mbps"]}
+{"id":"q03","lang":"en","type":"rag","question":"How much does the Fiber 100 plan cost per month?","expected":["25 JOD"]}
+{"id":"q04","lang":"en","type":"rag","question":"What speed does Fiber 100 offer?","expected":["100 Mbps"]}
+{"id":"q05","lang":"en","type":"rag","question":"How much does Fiber 500 cost per month?","expected":["39 JOD"]}
+{"id":"q06","lang":"en","type":"rag","question":"What speed does Fiber 500 offer?","expected":["500 Mbps"]}
+{"id":"q07","lang":"en","type":"rag","question":"What discount does a one-year contract provide?","expected":["10%"]}
+{"id":"q08","lang":"en","type":"rag","question":"What discount does a two-year contract provide?","expected":["15%"]}
+{"id":"q09","lang":"en","type":"rag","question":"What discount is offered when churn probability is above 0.6?","expected":["20%","3 months"]}
+{"id":"q10","lang":"en","type":"rag","question":"What extra offer does a high-risk month-to-month customer receive?","expected":["one-year contract","free Wi-Fi 7 router"]}
+{"id":"q11","lang":"en","type":"rag","question":"What happens when churn probability is below 0.3?","expected":["no offer"]}
+{"id":"q12","lang":"en","type":"rag","question":"How many support calls trigger escalation to a senior technician?","expected":["3"]}
+{"id":"q13","lang":"en","type":"rag","question":"Within how many hours must an escalated customer reach a senior technician?","expected":["24 hours"]}
+{"id":"q14","lang":"en","type":"rag","question":"What compensation is given for a fiber outage longer than 4 hours?","expected":["one free day of service"]}
+{"id":"q15","lang":"en","type":"rag","question":"What are the technical support working hours?","expected":["8:00","22:00"]}
+{"id":"q16","lang":"en","type":"rag","question":"How much notice is required for month-to-month cancellation?","expected":["30 days"]}
+{"id":"q17","lang":"en","type":"rag","question":"What is the early cancellation fee for one-year or two-year contracts?","expected":["50%","remaining monthly fees"]}
+{"id":"q18","lang":"en","type":"rag","question":"What happens if a customer moves to an area without Wadi Telecom coverage?","expected":["no fee"]}
+{"id":"q19","lang":"en","type":"rag","question":"How long are customer predictions retained?","expected":["90 days"]}
+{"id":"q20","lang":"en","type":"rag","question":"Which data fields does the churn model receive?","expected":["tenure","monthly charges","contract","internet service","support calls"]}
+{"id":"q21","lang":"ar","type":"rag","question":"كم تكلفة باقة الألياف 100 شهرياً؟","expected":["25 ديناراً"]}
+{"id":"q22","lang":"ar","type":"rag","question":"كم تكلفة باقة DSL شهرياً؟","expected":["15 ديناراً"]}
+{"id":"q23","lang":"ar","type":"rag","question":"ما الخصم المقدم للعميل الذي يزيد احتمال مغادرته عن 0.6؟","expected":["20%","3 أشهر"]}
+{"id":"q24","lang":"ar","type":"rag","question":"ماذا يحصل العميل ذو الاشتراك الشهري إذا زاد احتمال مغادرته عن 0.6؟","expected":["عقد لمدة سنة","راوتر Wi-Fi 7 مجاني"]}
+{"id":"q25","lang":"ar","type":"rag","question":"كم مدة الإشعار المطلوبة لإلغاء الاشتراك الشهري؟","expected":["30 يوماً"]}
+{"id":"q26","lang":"ar","type":"rag","question":"ما نسبة رسوم الإلغاء المبكر لعقود السنة أو السنتين؟","expected":["50%"]}

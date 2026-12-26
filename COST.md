@@ -60,3 +60,15 @@ This is a comparative estimate, not a fixed quotation. Actual monthly costs depe
 - [Azure Container Apps Pricing](https://azure.microsoft.com/en-us/pricing/details/container-apps/)
 - [Azure Container Apps Billing](https://learn.microsoft.com/en-us/azure/container-apps/billing)
 - [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
+
+## Lab 6: LLM serving cost
+
+| Setup | Model | Concurrency | TTFT median (s) | TTFT worst (s) | Tokens/s | $ per 1M tokens |
+|---|---|---|---|---|---|---|
+| Laptop, RTX 4050 (23% CPU / 77% GPU) | qwen3:4b-instruct | 1 | 0.06 | 0.08 | 17.0 | n/a |
+| Laptop, RTX 4050 (23% CPU / 77% GPU) | qwen3:4b-instruct | 4 | 0.15 | 22.65 | 18.5 | n/a |
+| Cloud size, 2 vCPU / 4 GiB (local) | qwen2.5:3b | 1 | 0.90 | 1.29 | 1.5 | 40.31 |
+| Cloud size, 2 vCPU / 4 GiB (local) | qwen2.5:3b | 4 | 85.84 | 88.49 | 2.3 | 25.60 |
+
+Price used: $0.216 per hour (Azure Container Apps, 2 vCPU and 4 GiB).
+Cold start: 5.950s s.
